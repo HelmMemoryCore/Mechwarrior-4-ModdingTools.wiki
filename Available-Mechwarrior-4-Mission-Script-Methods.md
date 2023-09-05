@@ -5,7 +5,7 @@ PlayVoiceOverOnce(string filePath, int globalCharacter);
 ```
 
 Examples:
-```
+```c++
 PlayVoiceOver("VO\OP3\MI1\Alpha",talker_PI4);
 PlayVoiceOver("VO\OP3\MI1\Alpha",talker_Ian);
 PlayVoiceOver("VO\OP3\MI1\AlphaDead",Talker_Rat);
@@ -20,6 +20,6 @@ StartMusic(string filePath, float fadeIn, float fadeOut, int ambientDelay);
 ```
 
 Examples:
-```
+```c++
 StartMusic("Music\Sander",3.5,3.0,50);
 ```
