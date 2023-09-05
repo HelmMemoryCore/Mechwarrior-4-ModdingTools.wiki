@@ -1,1 +1,2 @@
 [How to Edit the Free Market](https://www.youtube.com/watch?v=OY2iwwzr81Y)
+[How to modify the free-market mechs and starting mechs in Campaign mode](https://www.youtube.com/watch?v=vPTqy2flR48)
