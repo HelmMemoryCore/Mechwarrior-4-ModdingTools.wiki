@@ -1,3 +1,5 @@
+FileName: 8869_mwconst.abi - located in "core.mw4/ablscripts/"
+
 ```c++
 //************************
 //MW4 Mission Const Include File 4/8
