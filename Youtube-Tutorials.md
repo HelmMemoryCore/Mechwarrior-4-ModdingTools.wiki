@@ -2,3 +2,6 @@
 
 
 [How to modify the free-market mechs and starting mechs in Campaign mode](https://www.youtube.com/watch?v=vPTqy2flR48)
+
+
+[How to add new audio tracks](https://www.youtube.com/watch?v=DyZRLPDmEOo&ab_channel=JGxDATA)
