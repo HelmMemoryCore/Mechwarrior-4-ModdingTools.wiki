@@ -53,11 +53,10 @@ The last one is found in "..\textures.mw4\textures\hud"
 
 Not sure if this is relevant, but I checked a couple of these files, and the fourth hexadecimal from the right are basically the same for all of these files.
 
-CL_Eaton_01.tga and MB_eaton_01.tga both have 0F as the hexadecimal
-CM_eaton_MM_01.tga both have 12 as the hexadecimal
-
-PostMission_Cas.wav has 2E
-PreMission_Cas.wav has 2D
+* CL_Eaton_01.tga and MB_eaton_01.tga both have 0F as the hexadecimal
+* CM_eaton_MM_01.tga both have 12 as the hexadecimal
+* PostMission_Cas.wav has 2E
+* PreMission_Cas.wav has 2D
 
 ### Mission Changes
 
