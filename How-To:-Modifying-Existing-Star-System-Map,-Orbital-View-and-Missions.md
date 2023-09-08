@@ -17,9 +17,9 @@ Recommended Software Needed:
   * Not required, but helpful for looking at the Hexidecimal files
   * https://apps.microsoft.com/store/detail/super-hex-editor/9NNT3NJHSF16?hl=en-us&gl=us
 
-### Star System Map Changes
+## Star System Map Changes
 
-### Orbital View Changes
+## Orbital View Changes
 
 If you go to props.mw4\missions and open up a mission (**like eaton01_mercalley\eaton01_mercalley.instance{campaigninterfaceplug}campaigns\8788_klhndcampaign**) using Super Hex Editor you will see a hexidecimal file like this:
 
@@ -58,6 +58,6 @@ Not sure if this is relevant, but I checked a couple of these files, and the fou
 * PostMission_Cas.wav has 2E
 * PreMission_Cas.wav has 2D
 
-### Mission Changes
+## Mission Changes
 
 Under Construction.
