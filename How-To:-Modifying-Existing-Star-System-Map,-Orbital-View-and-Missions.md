@@ -11,7 +11,7 @@ If you are wanting to modify the vanilla Mechwarrior 4 Mercenaries experience, i
   * Used for looking at Script files.
   * https://code.visualstudio.com/
 * Visual Studio 2022 Community Edition or latest version / edition
-  * Used for looking at and modifying the strings in "..\Mechwarrior4_Mercenaries\ScriptStrings_MERCS.dll"
+  * Used for looking at and modifying the strings in your base Mechwarrior 4: Mercenaries install at "..\Mechwarrior4_Mercenaries\ScriptStrings_MERCS.dll"
   * https://visualstudio.microsoft.com/vs/community/
 * Super Hex Editor
   * Not required, but helpful for looking at the Hexidecimal files
