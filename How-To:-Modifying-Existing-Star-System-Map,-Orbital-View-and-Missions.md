@@ -21,6 +21,11 @@ Recommended Software Needed:
 
 ### Orbital View Changes
 
+If you go to props.mw4\missions and open up a mission (**like eaton01_mercalley\eaton01_mercalley.instance{campaigninterfaceplug}campaigns\8788_klhndcampaign**) using Super Hex Editor you will see a hexidecimal file like this:
+
+![image](https://github.com/HelmMemoryCore/Mechwarrior-4-ModdingTools/assets/33187112/466a3f3f-4f02-4da5-b974-13e4ee787435)
+
+
 ### Mission Changes
 
 Under Construction.
