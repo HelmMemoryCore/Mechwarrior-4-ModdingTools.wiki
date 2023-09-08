@@ -6,6 +6,7 @@ Recommended Software Needed:
 * **MW4eXtractor.exe**
   * Required for extracting the raw contents of props.mw4 and texture.mw4.
   * Found in this Repository, can pull it down either using **git** or Downloading as a Zip File.
+  * https://github.com/HelmMemoryCore/Mechwarrior-4-ModdingTools/archive/refs/heads/main.zip
 * Visual Studio Code
   * Used for looking at Script files.
   * https://code.visualstudio.com/
