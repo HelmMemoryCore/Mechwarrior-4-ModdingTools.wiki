@@ -4,10 +4,17 @@ If you are wanting to modify the vanilla Mechwarrior 4 Mercenaries experience, i
 Recommended Software Needed:
 
 * **MW4eXtractor.exe**
+  * Required for extracting the raw contents of props.mw4 and texture.mw4.
   * Found in this Repository, can pull it down either using git or Downloading as a Zip File.
 * Visual Studio Code
-* Visual Studio 2022 Community Edition
+  * Used for looking at Script files.
+  * https://code.visualstudio.com/
+* Visual Studio 2022 Community Edition or latest version / edition
+  * Used for looking at and modifying the strings in "..\Mechwarrior4_Mercenaries\ScriptStrings_MERCS.dll"
+  * https://visualstudio.microsoft.com/vs/community/
 * Super Hex Editor
+  * Not required, but helpful for looking at the Hexidecimal files
+  * https://apps.microsoft.com/store/detail/super-hex-editor/9NNT3NJHSF16?hl=en-us&gl=us
 
 ### Star System Map Changes
 
