@@ -4,7 +4,7 @@ If you are wanting to modify the vanilla Mechwarrior 4 Mercenaries experience, i
 Recommended Software Needed:
 
 * **MW4eXtractor.exe**
-  * Found in this Repository
+  * Found in this Repository, can pull it down either using git or Downloading as a Zip File.
 * Visual Studio Code
 * Visual Studio 2022 Community Edition
 * Super Hex Editor
