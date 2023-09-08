@@ -27,12 +27,11 @@ If you go to props.mw4\missions and open up a mission (**like eaton01_mercalley\
 
 Notice the strings that you see in plain-text:
 
-CL_Eaton_01.tga
-MB_eaton_01.tga
-CM_eaton_MM_01.tga
-CM_eaton_MM_01.tga
-Content\Audio\VO\Eaton\MI1\PostMission_Cas.wav
-Content\Audio|VO\Eaton\MI1\PreMission_Cas.wav
+* CL_Eaton_01.tga
+* MB_eaton_01.tga
+* CM_eaton_MM_01.tga
+* Content\Audio\VO\Eaton\MI1\PostMission_Cas.wav
+* Content\Audio|VO\Eaton\MI1\PreMission_Cas.wav
 
 The Wav files refer to the Pre-Mission and Post-Mission briefing Castle gives you.
 
