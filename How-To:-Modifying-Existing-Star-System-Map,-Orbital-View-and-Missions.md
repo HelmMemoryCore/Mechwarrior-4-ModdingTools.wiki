@@ -5,7 +5,7 @@ Recommended Software Needed:
 
 * **MW4eXtractor.exe**
   * Required for extracting the raw contents of props.mw4 and texture.mw4.
-  * Found in this Repository, can pull it down either using git or Downloading as a Zip File.
+  * Found in this Repository, can pull it down either using **git** or Downloading as a Zip File.
 * Visual Studio Code
   * Used for looking at Script files.
   * https://code.visualstudio.com/
