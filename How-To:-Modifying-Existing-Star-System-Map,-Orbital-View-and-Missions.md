@@ -61,6 +61,7 @@ Not sure if this is relevant, but I checked a couple of these files, and the fou
 ### Orbital View Changes - Summary
 
 * If we change **MB_Eaton_01.tga** or another .tga file equivalent, this means we can swap out the preview Orbital View image before we get into the Mission Briefing screen.
+* The **CL_Eaton_01.tga** or another .tga file equivalent are basically not relevant for changes. They are completely optional.
 
 ## Mission Changes
 
