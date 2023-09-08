@@ -58,6 +58,10 @@ Not sure if this is relevant, but I checked a couple of these files, and the fou
 * PostMission_Cas.wav has 2E
 * PreMission_Cas.wav has 2D
 
+### Orbital View Changes - Summary
+
+* If we change **MB_Eaton_01.tga** or another .tga file equivalent, this means we can swap out the preview Orbital View image before we get into the Mission Briefing screen.
+
 ## Mission Changes
 
 Under Construction.
