@@ -5,3 +5,6 @@
 
 
 [How to add new audio tracks](https://www.youtube.com/watch?v=DyZRLPDmEOo&ab_channel=JGxDATA)
+
+
+[How to modify campaign missions](https://www.youtube.com/watch?v=EU6MvMWN2ho)
