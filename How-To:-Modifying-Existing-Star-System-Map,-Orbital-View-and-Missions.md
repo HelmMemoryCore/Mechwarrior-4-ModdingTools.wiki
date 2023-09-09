@@ -17,6 +17,9 @@ If you are wanting to modify the vanilla Mechwarrior 4 Mercenaries experience, i
   * Not required, but helpful for looking at the Hexidecimal files
   * https://apps.microsoft.com/store/detail/super-hex-editor/9NNT3NJHSF16?hl=en-us&gl=us
 
+### Important Files / Scripts
+* props.mw4\13633_starsystem.script
+
 ## Star System Map Changes
 
 ## Orbital View Changes
