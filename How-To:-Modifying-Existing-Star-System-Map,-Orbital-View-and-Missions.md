@@ -19,6 +19,9 @@ If you are wanting to modify the vanilla Mechwarrior 4 Mercenaries experience, i
 
 ### Important Files / Scripts
 * props.mw4\13633_starsystem.script
+  * Star System - Script
+* props.mw4\13570_campaignscreen.script
+  * Orbital View - Script
 
 ## Star System Map Changes
 
