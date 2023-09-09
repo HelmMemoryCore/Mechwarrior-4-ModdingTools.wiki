@@ -23,6 +23,9 @@ If you are wanting to modify the vanilla Mechwarrior 4 Mercenaries experience, i
 * props.mw4\13570_campaignscreen.script
   * Orbital View - Script
 
+### Still trying to figure out (2023-09-09)
+* szMsnBtn_Title -> Might be the Text that's the title of the mission.
+
 ## Star System Map Changes
 
 ## Orbital View Changes
