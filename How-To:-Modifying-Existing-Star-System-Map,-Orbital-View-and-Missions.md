@@ -23,8 +23,17 @@ If you are wanting to modify the vanilla Mechwarrior 4 Mercenaries experience, i
 * props.mw4\13570_campaignscreen.script
   * Orbital View - Script
 
-### Still trying to figure out (2023-09-09)
-* szMsnBtn_Title -> Might be the Text that's the title of the mission.
+### Need to write up
+
+
+if ( equal$( szMsnBtn_Title, "Halloran V - Escort" ) )
+{
+  oMissionButton[i].szExtText     = "Halloran V - Tech Convoy"
+}
+else
+{
+  oMissionButton[i].szExtText     = szMsnBtn_Title
+}
 
 ## Star System Map Changes
 
