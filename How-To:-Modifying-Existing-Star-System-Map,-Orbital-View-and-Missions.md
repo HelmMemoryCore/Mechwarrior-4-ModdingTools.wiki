@@ -25,7 +25,7 @@ If you are wanting to modify the vanilla Mechwarrior 4 Mercenaries experience, i
 
 ### Need to write up
 
-
+```c++
 if ( equal$( szMsnBtn_Title, "Halloran V - Escort" ) )
 {
   oMissionButton[i].szExtText     = "Halloran V - Tech Convoy"
@@ -34,6 +34,7 @@ else
 {
   oMissionButton[i].szExtText     = szMsnBtn_Title
 }
+```
 
 ## Star System Map Changes
 
