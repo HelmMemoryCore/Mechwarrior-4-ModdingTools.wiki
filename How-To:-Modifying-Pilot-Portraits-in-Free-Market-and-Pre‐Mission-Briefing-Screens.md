@@ -82,25 +82,37 @@ Feel free to use this as many times as you need to in order to get satisfactory 
 
 Now we are at the fun part. If you are doing a full conversion, there are 26 places you need to make changes for your newly generated pilot portraits to show up and one of those is a bit more involved than the others.
 
-* **props.mw4\mercsshellscripts\mechbay\graphics**
+* Inside of **props.mw4\mercsshellscripts\mechbay\graphics**
 
   * 14200_personnel_0.tga
-  * 14200_personnel_0.tga
-  * 14200_personnel_0.tga
-  * 14200_personnel_0.tga
-  * 14200_personnel_0.tga
-  * 14200_personnel_0.tga
-  * 14200_personnel_0.tga
-  * 14200_personnel_0.tga
-  * 14200_personnel_0.tga
-  * 14200_personnel_0.tga
-  * 14200_personnel_0.tga
-  * 14200_personnel_0.tga
-  * 14200_personnel_0.tga
-  * 14200_personnel_0.tga
-  * 14200_personnel_0.tga
-  * 14200_personnel_0.tga
-  * 14200_personnel_0.tga
+  * 14201_personnel_1.tga
+  * 14202_personnel_10.tga
+  * 14203_personnel_11.tga
+  * 14204_personnel_12.tga
+  * 14205_personnel_13.tga
+  * 14206_personnel_14.tga
+  * 14207_personnel_15.tga
+  * 14208_personnel_16.tga
+  * 14209_personnel_17.tga
+  * 14210_personnel_18.tga
+  * 14211_personnel_19.tga
+  * 14212_personnel_2.tga
+  * 14213_personnel_20.tga
+  * 14214_personnel_21.tga
+  * 14223_personnel_3.tga
+  * 14234_personnel_4.tga
+  * 14245_personnel_5.tga
+  * 14246_personnel_6.tga
+  * 14247_personnel_7.tga
+  * 14248_personnel_8.tga
+  * 14249_personnel_9.tga
 
+* Inside of **mercsshellscripts\graphics**
+
+  * 13774_cm_lancemates
+  * 13821_castle-port
+  * 13930_spectre-port
+
+13774_cm_lancemates is the hardest one. We will do that one last.
 
 ## Recompiling **props.mw4**
