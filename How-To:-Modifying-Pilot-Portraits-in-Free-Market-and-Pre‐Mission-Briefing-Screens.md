@@ -76,7 +76,8 @@ After picking your Image Style and pasting your prompt it, you are ready to gene
 
 ![image](https://github.com/HelmMemoryCore/Mechwarrior-4-ModdingTools/assets/33187112/d3dde941-ffe8-47b5-844a-98ab772ac84b)
 
+Feel free to use this as many times as you need to in order to get satisfactory results.
 
-## Preparing the new **13774_cm_lancemates.tga** file
+## Preparing the new Pilot Portrait Files
 
 ## Recompiling **props.mw4**
