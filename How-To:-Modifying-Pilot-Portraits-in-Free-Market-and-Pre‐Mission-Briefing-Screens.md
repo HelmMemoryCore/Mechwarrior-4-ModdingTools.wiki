@@ -25,5 +25,10 @@ If you are wanting to modify the vanilla Mechwarrior 4 Mercenaries experience, i
   * 13930_spectre-port.tga - Spectre
   * 13774_cm_lancemates.tga - Vertically Aligned Lancemate Roster
 
-## How to create your own AI Generated - Pilot Portraits
+## Extracting **props.mw4**
 
+## Creating your own AI Generated - Pilot Portraits
+
+## Preparing the new **13774_cm_lancemates.tga** file
+
+## Recompiling **props.mw4**
