@@ -166,4 +166,14 @@ Rinse and Repeat for all of your new Pilot Portraits.
 
 ### Setting up 13774_cm_lancemates.tga
 
+The Pre-Mission Briefing Pilot Portraits are stacked Vertically Aligned in the same order list noted above:
+
+![image](https://github.com/HelmMemoryCore/Mechwarrior-4-ModdingTools/assets/33187112/4bbeb61b-e7ae-46a8-bdd2-4df526a8ab3e)
+
+
+When you are finished, the 13774_cm_lanemates.tga file should look something similar to this:
+
+![image](https://github.com/HelmMemoryCore/Mechwarrior-4-ModdingTools/assets/33187112/120ab500-e1ae-4d50-a693-f81cf3304822)
+
+
 ## Recompiling **props.mw4**
