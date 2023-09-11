@@ -87,32 +87,55 @@ Now we are at the fun part. If you are doing a full conversion, there are 26 pla
   * 14200_personnel_0.tga
     * Falcon
   * 14201_personnel_1.tga
+    * Rufus
   * 14202_personnel_10.tga
+    * Spirit
   * 14203_personnel_11.tga
+    * Goof
   * 14204_personnel_12.tga
+    * Bullseye
   * 14205_personnel_13.tga
+    * Gator
   * 14206_personnel_14.tga
+    * Beowulf
   * 14207_personnel_15.tga
+    * Goat
   * 14208_personnel_16.tga
+    * Goblin
   * 14209_personnel_17.tga
+    * Black Jack
   * 14210_personnel_18.tga
+    * Scooter
   * 14211_personnel_19.tga
+    * Scrapper
   * 14212_personnel_2.tga
+    * Angel
   * 14213_personnel_20.tga
+    * Blaze
   * 14214_personnel_21.tga
+    * Buzz
   * 14223_personnel_3.tga
+    * Shredder
   * 14234_personnel_4.tga
+    * Rubius
   * 14245_personnel_5.tga
+    * Mags
   * 14246_personnel_6.tga
+    * Hannibal
   * 14247_personnel_7.tga
+    * Bulldog
   * 14248_personnel_8.tga
+    * Mustang
   * 14249_personnel_9.tga
+    * Claymore
 
 * Inside of **mercsshellscripts\graphics**
 
   * 13774_cm_lancemates
   * 13821_castle-port
+    * Castle
   * 13930_spectre-port
+    * Spectre
 
 13774_cm_lancemates is the hardest one. We will do that one last.
 
