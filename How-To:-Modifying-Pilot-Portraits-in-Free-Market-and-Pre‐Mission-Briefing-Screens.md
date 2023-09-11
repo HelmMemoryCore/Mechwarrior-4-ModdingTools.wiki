@@ -10,3 +10,11 @@ If you are wanting to modify the vanilla Mechwarrior 4 Mercenaries experience, i
 * GIMP
   * Or another image editing tool like Photoshop.
   * https://www.gimp.org/
+
+### Important Files / Scripts
+* props.mw4\mercsshellscripts\mechbay\graphics
+  * Free Market Pilot Portrait .tga files located
+  * Files range from **14200_personnel_0.tga** to **14214_personnel_21.tga**
+    and **14245_personnel_5.tga** to **14249_personnel_9.tga**
+* props.mw4\13570_campaignscreen.script
+  * Orbital View - Script
