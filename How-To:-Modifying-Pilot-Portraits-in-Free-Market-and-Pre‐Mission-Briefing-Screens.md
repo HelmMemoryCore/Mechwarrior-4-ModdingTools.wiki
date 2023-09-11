@@ -72,7 +72,7 @@ Once you are ready, we can start telling the prompt to generate images. These we
 
 * Angel - portrait, long dark brown hair woman, ponytail, early 20s, long hair, looking straight on, close-up head shot, cinematic lighting, flat blue background, science fiction, high quality, black turtle neck
 
-After picking your Image Style and pasting your prompt it, you are ready to generate your batch of images:
+After picking your Image Style and giving a description of what you want created, you can now generate your images:
 
 ![image](https://github.com/HelmMemoryCore/Mechwarrior-4-ModdingTools/assets/33187112/d3dde941-ffe8-47b5-844a-98ab772ac84b)
 
