@@ -13,6 +13,7 @@ If you are wanting to modify the vanilla Mechwarrior 4 Mercenaries experience, i
   * https://www.gimp.org/
 * Dreamstudio
   * Or another AI Image Generator
+  * IMPORTANT - NOT A FREE SERVICE. REQUIRES MONEY TO GET GENERATED IMAGES.
   * https://dreamstudio.ai/
 
 ### Important Files / Scripts
@@ -53,8 +54,24 @@ If you've done that correctly, you should see a props.mw4 and the contents insid
 
 ![image](https://github.com/HelmMemoryCore/Mechwarrior-4-ModdingTools/assets/33187112/1107a06a-e2f3-423c-a62f-83ba6bb32b1b)
 
-
 ## Creating your own AI Generated - Pilot Portraits
+
+Now, to create our Pilot Portraits, I've decided to use DreamStudio. It gave me pretty good results without too much difficulty playing around with the prompts.
+
+* https://dreamstudio.ai
+
+NOTE: DreamStudio and other AI Image Generation Services are **NOT** free. It requires you to pay in order to generate images. Fortunately, I thought DreamStudio's price per image was fair, which is why I ended up using it.
+
+Once you are ready, we can start telling the prompt to generate images. These were the some of the text prompts I gave it to generate the images I used for the my Pilot Portraits Mod:
+
+* Blaze - portrait, orange hair woman, late 30s, long hair, black shirt, looking straight on, close-up head shot, cinematic lighting, flat yellow background, science fiction, high quality, black turtle neck
+
+* Spirit - portrait, short dark brown hair woman, middle aged,  black shirt, looking straight on, close-up head shot, cinematic lighting, flat blue background, science fiction, high quality, black turtle neck
+
+* Mustang - portrait, long blonde hair woman, mid 40s,  black shirt, looking straight on, close-up head shot, cinematic lighting, flat yellow background, science fiction, high quality, black turtle neck
+
+* Angel - portrait, long dark brown hair woman, ponytail, early 20s, long hair, looking straight on, close-up head shot, cinematic lighting, flat blue background, science fiction, high quality, black turtle neck
+
 
 ## Preparing the new **13774_cm_lancemates.tga** file
 
