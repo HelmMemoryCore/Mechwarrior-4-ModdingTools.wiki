@@ -158,7 +158,7 @@ Lastly, with our newly shrink image, we want to go to File -> Export As
 
 ![image](https://github.com/HelmMemoryCore/Mechwarrior-4-ModdingTools/assets/33187112/356b04a3-5ebb-42dd-85f5-4c6ef97d7f6d)
 
-Then Export the image as a .tga file. (Example: new mags 2.tga)
+Then Export the image as a .tga file. You can name it as a backup like **new mags.tga**. Or you can name it right away for it's intended spot inside of props.mw4 when we recompile it. In this case, since this is supposed to be Mag's new Pilot Portrait, it will be **14245_personnel_5.tga**.
 
 ![image](https://github.com/HelmMemoryCore/Mechwarrior-4-ModdingTools/assets/33187112/f487822c-0e76-4e24-a567-2a876676fc90)
 
