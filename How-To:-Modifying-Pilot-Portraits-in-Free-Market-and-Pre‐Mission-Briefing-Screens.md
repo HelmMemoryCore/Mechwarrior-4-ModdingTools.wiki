@@ -85,6 +85,7 @@ Now we are at the fun part. If you are doing a full conversion, there are 26 pla
 * Inside of **props.mw4\mercsshellscripts\mechbay\graphics**
 
   * 14200_personnel_0.tga
+    * Falcon
   * 14201_personnel_1.tga
   * 14202_personnel_10.tga
   * 14203_personnel_11.tga
