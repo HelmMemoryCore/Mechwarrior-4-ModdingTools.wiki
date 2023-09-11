@@ -170,6 +170,19 @@ The Pre-Mission Briefing Pilot Portraits are stacked Vertically Aligned in the s
 
 ![image](https://github.com/HelmMemoryCore/Mechwarrior-4-ModdingTools/assets/33187112/4bbeb61b-e7ae-46a8-bdd2-4df526a8ab3e)
 
+For all of the Pilot Portraits you want to change, we need to Copy and Paste the new portrait exactly on top of the intended pilot it's meant to replace.
+
+Open up your newly resized Pilot Portrait, left click on the image and hit CTRL-C (Copy).
+
+Now go to 13774_cm_lancemates.tga and hit CTRL-V (Paste):
+
+![image](https://github.com/HelmMemoryCore/Mechwarrior-4-ModdingTools/assets/33187112/2f8daaec-1518-49c5-8f15-6c567194aa3c)
+
+Now we want to use the arrow keys to move her up to where the original Mags Portrait is:
+
+![image](https://github.com/HelmMemoryCore/Mechwarrior-4-ModdingTools/assets/33187112/4af32950-69f5-4993-a785-26788ee20974)
+
+Now rinse and repeat for all of the other Portraits.
 
 When you are finished, the 13774_cm_lanemates.tga file should look something similar to this:
 
