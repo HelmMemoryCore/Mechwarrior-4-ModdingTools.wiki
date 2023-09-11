@@ -85,5 +85,22 @@ Now we are at the fun part. If you are doing a full conversion, there are 26 pla
 * **props.mw4\mercsshellscripts\mechbay\graphics**
 
   * 14200_personnel_0.tga
+  * 14200_personnel_0.tga
+  * 14200_personnel_0.tga
+  * 14200_personnel_0.tga
+  * 14200_personnel_0.tga
+  * 14200_personnel_0.tga
+  * 14200_personnel_0.tga
+  * 14200_personnel_0.tga
+  * 14200_personnel_0.tga
+  * 14200_personnel_0.tga
+  * 14200_personnel_0.tga
+  * 14200_personnel_0.tga
+  * 14200_personnel_0.tga
+  * 14200_personnel_0.tga
+  * 14200_personnel_0.tga
+  * 14200_personnel_0.tga
+  * 14200_personnel_0.tga
+
 
 ## Recompiling **props.mw4**
