@@ -10,6 +10,9 @@ If you are wanting to modify the vanilla Mechwarrior 4 Mercenaries experience, i
 * GIMP
   * Or another image editing tool like Photoshop.
   * https://www.gimp.org/
+* Dreamstudio
+  * Or another AI Image Generator
+  * https://dreamstudio.ai/
 
 ### Important Files / Scripts
 * **props.mw4\mercsshellscripts\mechbay\graphics**
@@ -21,3 +24,6 @@ If you are wanting to modify the vanilla Mechwarrior 4 Mercenaries experience, i
   * 13821_castle-port.tga - Castle
   * 13930_spectre-port.tga - Spectre
   * 13774_cm_lancemates.tga - Vertically Aligned Lancemate Roster
+
+## How to create your own AI Generated - Pilot Portraits
+
