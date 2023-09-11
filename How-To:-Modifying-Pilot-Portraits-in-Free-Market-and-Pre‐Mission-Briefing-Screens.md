@@ -154,5 +154,14 @@ Third, change the Width and Height to 48 x 48. Keep everything else exactly the 
 
 ![image](https://github.com/HelmMemoryCore/Mechwarrior-4-ModdingTools/assets/33187112/547f3a17-b25c-4ccb-a551-ac38c8682683)
 
+Lastly, with our newly shrink image, we want to go to File -> Export As
+
+![image](https://github.com/HelmMemoryCore/Mechwarrior-4-ModdingTools/assets/33187112/356b04a3-5ebb-42dd-85f5-4c6ef97d7f6d)
+
+Then Export the image as a .tga file. (Example: new mags 2.tga)
+
+![image](https://github.com/HelmMemoryCore/Mechwarrior-4-ModdingTools/assets/33187112/f487822c-0e76-4e24-a567-2a876676fc90)
+
+
 
 ## Recompiling **props.mw4**
