@@ -166,7 +166,7 @@ Rinse and Repeat for all of your new Pilot Portraits.
 
 ### Setting up 13774_cm_lancemates.tga
 
-The Pre-Mission Briefing Pilot Portraits are stacked Vertically Aligned in the same order list noted above:
+All of the Pre-Mission Briefing Pilot Portraits are actually stacked Vertically Aligned:
 
 ![image](https://github.com/HelmMemoryCore/Mechwarrior-4-ModdingTools/assets/33187112/4bbeb61b-e7ae-46a8-bdd2-4df526a8ab3e)
 
