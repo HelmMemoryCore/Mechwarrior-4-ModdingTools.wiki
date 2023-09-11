@@ -162,6 +162,8 @@ Then Export the image as a .tga file. (Example: new mags 2.tga)
 
 ![image](https://github.com/HelmMemoryCore/Mechwarrior-4-ModdingTools/assets/33187112/f487822c-0e76-4e24-a567-2a876676fc90)
 
+Rinse and Repeat for all of your new Pilot Portraits.
 
+### Setting up 13774_cm_lancemates.tga
 
 ## Recompiling **props.mw4**
