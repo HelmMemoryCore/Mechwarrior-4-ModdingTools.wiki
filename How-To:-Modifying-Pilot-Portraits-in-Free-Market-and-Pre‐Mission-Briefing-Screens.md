@@ -6,6 +6,7 @@ If you are wanting to modify the vanilla Mechwarrior 4 Mercenaries experience, i
 * **MW4eXtractor.exe**
   * Required for extracting the raw contents of props.mw4 and texture.mw4.
   * Found in this Repository, can pull it down either using **git** or Downloading as a Zip File.
+  * https://www.moddb.com/games/mechwarrior-4-mercenaries/downloads/star-league-cache-mechwarrior-4-mod-tools
   * https://github.com/HelmMemoryCore/Mechwarrior-4-ModdingTools/archive/refs/heads/main.zip
 * GIMP
   * Or another image editing tool like Photoshop.
@@ -26,6 +27,11 @@ If you are wanting to modify the vanilla Mechwarrior 4 Mercenaries experience, i
   * 13774_cm_lancemates.tga - Vertically Aligned Lancemate Roster
 
 ## Extracting **props.mw4**
+
+First, you want to extract the zip file containing Mechwarrior 4 Modding Tools - Star League Cache from either this GitHub Repository or from ModDB:
+
+  * https://www.moddb.com/games/mechwarrior-4-mercenaries/downloads/star-league-cache-mechwarrior-4-mod-tools
+  * https://github.com/HelmMemoryCore/Mechwarrior-4-ModdingTools/archive/refs/heads/main.zip
 
 ## Creating your own AI Generated - Pilot Portraits
 
