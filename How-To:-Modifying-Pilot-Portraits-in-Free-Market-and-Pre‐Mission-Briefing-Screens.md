@@ -47,6 +47,12 @@ Then select props.mw4 on the left sidebar and click **Extract it!**
 
 ![image](https://github.com/HelmMemoryCore/Mechwarrior-4-ModdingTools/assets/33187112/366cc1d4-b345-4cc9-a7e0-837c6e790b30)
 
+This will bring up a File Directory screen where you can designated a location for the extracted props.mw4 files to land.
+
+If you've done that correctly, you should see a props.mw4 and the contents inside that looks like this:
+
+![image](https://github.com/HelmMemoryCore/Mechwarrior-4-ModdingTools/assets/33187112/1107a06a-e2f3-423c-a62f-83ba6bb32b1b)
+
 
 ## Creating your own AI Generated - Pilot Portraits
 
