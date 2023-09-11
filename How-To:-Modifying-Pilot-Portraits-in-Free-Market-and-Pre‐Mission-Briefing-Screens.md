@@ -188,5 +188,32 @@ When you are finished, the 13774_cm_lanemates.tga file should look something sim
 
 ![image](https://github.com/HelmMemoryCore/Mechwarrior-4-ModdingTools/assets/33187112/120ab500-e1ae-4d50-a693-f81cf3304822)
 
+And make sure you export this image as **13774_cm_lanemates.tga**.
 
 ## Recompiling **props.mw4**
+
+Once we have resized all of our individual Pilot Portraits and set up 13774_cm_lanemates.tga, it's now time to recompile props.mw4. Start up **MW4eXtractor.exe** and open up props.mw4 again. This time, we want to click on **Replace Files**:
+
+![image](https://github.com/HelmMemoryCore/Mechwarrior-4-ModdingTools/assets/33187112/6b031709-b2a5-4e8d-847e-2c98efc5a469)
+
+Now click on **Add Files** and add all of our new Pilot Portraits.
+
+![image](https://github.com/HelmMemoryCore/Mechwarrior-4-ModdingTools/assets/33187112/9fb73275-97e4-47cb-a4d4-5e9c6c6d2bd9)
+
+Once you are ready, click **Compress!**
+
+![image](https://github.com/HelmMemoryCore/Mechwarrior-4-ModdingTools/assets/33187112/9f566f28-e2e1-4adc-a52f-68d5f24f551b)
+
+Inside of your Mechwarrior 4: Mercenaries Installation, there should be a new **_props.mw4**. That will contain the new props.mw4 with the Pilot Portraits inside. 
+
+![image](https://github.com/HelmMemoryCore/Mechwarrior-4-ModdingTools/assets/33187112/efb552fe-c619-4c37-9f3c-4954f9a77b48)
+
+**IMPORTANT: BACKUP YOUR ORIGINAL props.mw4 FILE BEFORE PROCEEDING**
+
+Delete the original props.mw4 and rename _props.mw4 to props.mw4. Then start up MW4Mercs.exe. If everything was done correctly, you should see your new pilot images in both the Free Market and the Pre-Mission Briefing Screen:
+
+![image](https://github.com/HelmMemoryCore/Mechwarrior-4-ModdingTools/assets/33187112/bb8cc56e-b5e5-4919-aa23-60b3fad09550)
+
+![image](https://github.com/HelmMemoryCore/Mechwarrior-4-ModdingTools/assets/33187112/57c38fc8-37d4-4cad-841a-c66818bdb5a1)
+
+Enjoy!
