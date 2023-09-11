@@ -33,6 +33,14 @@ First, you want to extract the zip file containing Mechwarrior 4 Modding Tools -
   * https://www.moddb.com/games/mechwarrior-4-mercenaries/downloads/star-league-cache-mechwarrior-4-mod-tools
   * https://github.com/HelmMemoryCore/Mechwarrior-4-ModdingTools/archive/refs/heads/main.zip
 
+Inside that zip file is a file named **MW4eXtractor.exe**. This will allow you to extract the contents of the .mw4 files inside of your Mechwarrior 4: Mercenaries installation.
+
+![image](https://github.com/HelmMemoryCore/Mechwarrior-4-ModdingTools/assets/33187112/beb90ce7-6c23-488e-a817-9c883045cf46)
+
+
+![image](https://github.com/HelmMemoryCore/Mechwarrior-4-ModdingTools/assets/33187112/d1b6d598-8413-4527-a6f6-ca9dee296c52)
+
+
 ## Creating your own AI Generated - Pilot Portraits
 
 ## Preparing the new **13774_cm_lancemates.tga** file
