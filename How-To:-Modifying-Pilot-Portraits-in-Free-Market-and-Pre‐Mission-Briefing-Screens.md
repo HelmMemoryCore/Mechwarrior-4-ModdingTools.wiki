@@ -132,6 +132,7 @@ Now we are at the fun part. If you are doing a full conversion, there are 26 pla
 * Inside of **mercsshellscripts\graphics**
 
   * 13774_cm_lancemates
+    * Vertically Aligned Set of all Lancemates
   * 13821_castle-port
     * Castle
   * 13930_spectre-port
