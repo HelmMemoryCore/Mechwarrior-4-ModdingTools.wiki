@@ -140,4 +140,19 @@ Now we are at the fun part. If you are doing a full conversion, there are 26 pla
 
 13774_cm_lancemates is the hardest one. We will do that one last.
 
+### Resizing Pilot Portrait Files for the Free Market and Pre-Mission Briefing
+
+First, you want to start up Gimp and open one of your newly AI Generated Pilot Portraits:
+
+![image](https://github.com/HelmMemoryCore/Mechwarrior-4-ModdingTools/assets/33187112/8e6de5e0-f36f-41b8-a1d7-0b934428b9c0)
+
+Second, go to the top bar and click Image -> Scale Image
+
+![image](https://github.com/HelmMemoryCore/Mechwarrior-4-ModdingTools/assets/33187112/f16428e5-c52b-4500-ad66-fc332a5d4d94)
+
+Third, change the Width and Height to 48 x 48. Keep everything else exactly the same. Then click **Scale**.
+
+![image](https://github.com/HelmMemoryCore/Mechwarrior-4-ModdingTools/assets/33187112/547f3a17-b25c-4ccb-a551-ac38c8682683)
+
+
 ## Recompiling **props.mw4**
