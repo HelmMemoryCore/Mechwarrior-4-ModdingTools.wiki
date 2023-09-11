@@ -37,8 +37,15 @@ Inside that zip file is a file named **MW4eXtractor.exe**. This will allow you t
 
 ![image](https://github.com/HelmMemoryCore/Mechwarrior-4-ModdingTools/assets/33187112/beb90ce7-6c23-488e-a817-9c883045cf46)
 
-
 ![image](https://github.com/HelmMemoryCore/Mechwarrior-4-ModdingTools/assets/33187112/d1b6d598-8413-4527-a6f6-ca9dee296c52)
+
+Next, we want to open props.mw4 inside of **MW4eXtractor.exe** application:
+
+![image](https://github.com/HelmMemoryCore/Mechwarrior-4-ModdingTools/assets/33187112/7250e184-7e47-47fb-863a-a40ac0f8fb98)
+
+Then select props.mw4 on the left sidebar and click **Extract it!**
+
+![image](https://github.com/HelmMemoryCore/Mechwarrior-4-ModdingTools/assets/33187112/366cc1d4-b345-4cc9-a7e0-837c6e790b30)
 
 
 ## Creating your own AI Generated - Pilot Portraits
