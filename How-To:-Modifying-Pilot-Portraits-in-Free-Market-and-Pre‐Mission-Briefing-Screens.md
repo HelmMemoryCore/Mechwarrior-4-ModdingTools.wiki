@@ -80,4 +80,10 @@ Feel free to use this as many times as you need to in order to get satisfactory 
 
 ## Preparing the new Pilot Portrait Files
 
+Now we are at the fun part. If you are doing a full conversion, there are 26 places you need to make changes for your newly generated pilot portraits to show up and one of those is a bit more involved than the others.
+
+* **props.mw4\mercsshellscripts\mechbay\graphics**
+
+  * 14200_personnel_0.tga
+
 ## Recompiling **props.mw4**
